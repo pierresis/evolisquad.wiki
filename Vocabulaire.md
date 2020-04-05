@@ -4,4 +4,4 @@ Tiles:
 ***
 Biome:
 ***
-Organisme:
+Organism:
