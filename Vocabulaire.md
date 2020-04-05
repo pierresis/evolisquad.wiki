@@ -4,6 +4,6 @@ Tiles:
 ***
 Biome:
 ***
-Organism:
+Evoli: is an organism.
 ***
 Gene:
