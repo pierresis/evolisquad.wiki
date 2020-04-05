@@ -1,1 +1,5 @@
-Map
+Map:
+***
+Tiles:
+***
+Biome:
