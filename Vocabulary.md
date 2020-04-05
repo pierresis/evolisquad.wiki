@@ -3,3 +3,5 @@ Map:
 Tiles:
 ***
 Biome:
+***
+Organisme:
